@@ -189,7 +189,7 @@ const capaOpala=$('#capa .q-opala');
 let passeio=0;const paraPasseio=()=>{cancelAnimationFrame(passeio);passeio=0};
 ['wheel','touchstart','pointerdown','keydown'].forEach(t=>addEventListener(t,paraPasseio,{passive:true}));
 function passeia(e,dura){paraPasseio();const de=scrollY;let t0;const passo=t=>{t0??=t;const n=Math.min(1,(t-t0)/dura),r=.22,s=(n<r?n*n/(2*r):n>1-r?1-r-(1-n)*(1-n)/(2*r):n-r/2)/(1-r);scrollTo(0,de+(altura(e)-de)*s);passeio=n<1?requestAnimationFrame(passo):0};passeio=requestAnimationFrame(passo)}
-$('#comeca').onclick=()=>{capaOpala.classList.add('aceso');if(calmo)ate(capitulos[0]);else setTimeout(()=>passeia(capitulos[0],7000),700)};
+$('#comeca').onclick=()=>{capaOpala.classList.add('aceso');if(calmo)ate(capitulos[0]);else setTimeout(()=>passeia(capitulos[0],3000),450)};
 $('#verColagens').onclick=$('#verColagens2').onclick=()=>entra(0,true);$('#voltar').onclick=()=>sai();
 /* guarda o ponto da leitura neste aparelho */
 let relogioLe;addEventListener('scroll',()=>{if(colagens)return;clearTimeout(relogioLe);relogioLe=setTimeout(()=>{if(colagens||scrollY<altura(historia)+H*.5)return;guarda.poe('linha',scrollY>altura(historia)+historia.offsetHeight-H?0:lendo())},350)},{passive:true});
