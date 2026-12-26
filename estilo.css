@@ -184,3 +184,6 @@ svg{display:block;width:100%;height:auto;overflow:visible}
 body:has(#nl-badge-frame){--bar:104px}
 body:has(#nl-badge-frame) #estrada{align-content:start;grid-template-rows:46px}
 @media (min-width:800px){body:has(#nl-badge-frame){--bar:46px}body:has(#nl-badge-frame) #estrada{padding-right:206px}}
+/* segunda tira da capa */
+#capa .rosto .inspira{display:table;margin-top:.5em;font-size:clamp(14px,1.45vw,19px);background:#f7f2e6;color:#17151a;transform:rotate(.8deg)}
+@media(max-aspect-ratio:9/10){#capa .rosto .inspira{font-size:clamp(14px,3.6vw,27px)}}
