@@ -185,7 +185,11 @@ function endereco(id){if(id===atual)return;atual=id;try{if(id)history.pushState(
 function rota(){const id=location.hash.slice(1);if(id===atual)return;atual=id;const c=porId(id),k=capitulos.find(a=>a.id===id);if(c&&c!==CAPA){if(!colagens)volta=marca();modo(true);vai(c)}else{const era=colagens;if(era)modo(false);if(k)ate(k);else if(era)volta>=0?ate(linhas[volta],70):scrollTo(0,0)}y=scrollY;acorda()}
 addEventListener('popstate',rota);addEventListener('hashchange',rota);
 const capaOpala=$('#capa .q-opala');
-$('#comeca').onclick=()=>{capaOpala.classList.add('aceso');setTimeout(()=>ate(capitulos[0],0,true),calmo?0:420)};
+/* saída da capa: rolagem lenta, com o Opala indo embora; qualquer toque da pessoa interrompe */
+let passeio=0;const paraPasseio=()=>{cancelAnimationFrame(passeio);passeio=0};
+['wheel','touchstart','pointerdown','keydown'].forEach(t=>addEventListener(t,paraPasseio,{passive:true}));
+function passeia(e,dura){paraPasseio();const de=scrollY;let t0;const passo=t=>{t0??=t;const n=Math.min(1,(t-t0)/dura),r=.22,s=(n<r?n*n/(2*r):n>1-r?1-r-(1-n)*(1-n)/(2*r):n-r/2)/(1-r);scrollTo(0,de+(altura(e)-de)*s);passeio=n<1?requestAnimationFrame(passo):0};passeio=requestAnimationFrame(passo)}
+$('#comeca').onclick=()=>{capaOpala.classList.add('aceso');if(calmo)ate(capitulos[0]);else setTimeout(()=>passeia(capitulos[0],7000),700)};
 $('#verColagens').onclick=$('#verColagens2').onclick=()=>entra(0,true);$('#voltar').onclick=()=>sai();
 /* guarda o ponto da leitura neste aparelho */
 let relogioLe;addEventListener('scroll',()=>{if(colagens)return;clearTimeout(relogioLe);relogioLe=setTimeout(()=>{if(colagens||scrollY<altura(historia)+H*.5)return;guarda.poe('linha',scrollY>altura(historia)+historia.offsetHeight-H?0:lendo())},350)},{passive:true});

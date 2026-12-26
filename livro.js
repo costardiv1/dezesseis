@@ -206,7 +206,7 @@ window.LIVRO=[
 "— Não.",
 "— Pois é. Mas você foi. — Estendeu a mão. — Jeremias. Me conta dele.",
 "Fazia muito tempo que ninguém pedia aquilo. Em casa, o assunto doía. Com Sofia, ele tinha medo de repetir as mesmas histórias. Jeremias ouviu tudo, sem olhar para o lado uma única vez, e perguntou as coisas certas. Ouvia tão bem que Johnny demorou para perceber Santo Cristo parado ali perto, com uma cara que ele não conhecia.",
-"Santo Cristo puxou o garoto pelo braço até a beira da piscina.",
+"Santo Cristo puxou Johnny pelo braço até a beira da piscina.",
 "— Garoto, vou te dar um conselho: desse aí, você não aceita nem água.",
 "— Ele só estava conversando.",
 "— É assim que ele faz. Escuta, eu sei do que estou falando. Eu sei mais do que queria. Vai para casa, João.",
