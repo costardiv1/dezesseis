@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dezesseis</title>
+<meta name="description" content="O livro completo para ler na página: Brasília, um Opala azul e um rapaz de dezesseis anos. Uma história por Vinícius Costardi.">
+<meta property="og:type" content="book"><meta property="og:title" content="Dezesseis"><meta property="og:description" content="O livro completo para ler na página: Brasília, um Opala azul e um rapaz de dezesseis anos. Uma história por Vinícius Costardi.">
+<meta property="og:url" content="https://dezesseis.xyz/"><meta property="og:image" content="https://dezesseis.xyz/previa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Anton&family=Bowlby+One&family=Literata:opsz,wght@7..72,400;7..72,600&family=Reenie+Beanie&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="livro">
+<section class="cena" id="capa" data-cap="capa">
+ <div class="palco" style="--c:#f7c21a">
+  <div class="rosto"><h1 aria-label="Dezesseis"></h1><p class="autor">uma história por Vinícius Costardi</p></div>
+  <div class="partida"><button class="agir" id="comeca">Começar a ler</button><button class="ler" id="continua" hidden>Continuar de onde parei</button><button class="ler" id="verColagens">Ver em colagens</button></div>
+ </div>
+</section>
+</main>
+<div id="historia"></div>
+<section id="doar"><div class="dentro">
+ <img src="img/pipa.webp" alt="" loading="lazy">
+ <div><h2>Se gostou da história, faça uma doação</h2>
+ <button class="agir fim" id="abrePix" aria-expanded="false" aria-controls="pix">Doar</button>
+ <div id="pix" hidden><svg class="qr" viewBox="0 0 57 57" role="img" aria-label="QR code do Pix" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h57v57H0z"/><path d="M4 4h7v1h-7zM13 4h2v1h-2zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM33 4h5v1h-5zM44 4h1v1h-1zM46 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM23 5h1v1h-1zM25 5h5v1h-5zM31 5h1v1h-1zM34 5h1v1h-1zM37 5h2v1h-2zM42 5h3v1h-3zM46 5h1v1h-1zM52 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h4v1h-4zM18 6h3v1h-3zM25 6h1v1h-1zM27 6h2v1h-2zM30 6h2v1h-2zM34 6h1v1h-1zM37 6h1v1h-1zM39 6h1v1h-1zM43 6h2v1h-2zM46 6h1v1h-1zM48 6h3v1h-3zM52 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM18 7h2v1h-2zM23 7h1v1h-1zM25 7h2v1h-2zM28 7h1v1h-1zM35 7h1v1h-1zM37 7h2v1h-2zM40 7h1v1h-1zM43 7h1v1h-1zM46 7h1v1h-1zM48 7h3v1h-3zM52 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM17 8h4v1h-4zM25 8h6v1h-6zM32 8h4v1h-4zM37 8h1v1h-1zM39 8h3v1h-3zM46 8h1v1h-1zM48 8h3v1h-3zM52 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h3v1h-3zM16 9h1v1h-1zM18 9h2v1h-2zM22 9h2v1h-2zM25 9h2v1h-2zM30 9h2v1h-2zM36 9h3v1h-3zM41 9h2v1h-2zM46 9h1v1h-1zM52 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM36 10h1v1h-1zM38 10h1v1h-1zM40 10h1v1h-1zM42 10h1v1h-1zM44 10h1v1h-1zM46 10h7v1h-7zM12 11h3v1h-3zM16 11h2v1h-2zM22 11h1v1h-1zM26 11h1v1h-1zM30 11h1v1h-1zM32 11h6v1h-6zM39 11h1v1h-1zM41 11h1v1h-1zM43 11h2v1h-2zM4 12h1v1h-1zM6 12h5v1h-5zM15 12h3v1h-3zM23 12h2v1h-2zM26 12h6v1h-6zM40 12h1v1h-1zM42 12h1v1h-1zM44 12h1v1h-1zM46 12h5v1h-5zM5 13h2v1h-2zM8 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM19 13h2v1h-2zM25 13h1v1h-1zM27 13h2v1h-2zM31 13h4v1h-4zM36 13h2v1h-2zM39 13h3v1h-3zM43 13h1v1h-1zM46 13h1v1h-1zM51 13h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM9 14h3v1h-3zM14 14h1v1h-1zM16 14h2v1h-2zM19 14h1v1h-1zM21 14h1v1h-1zM25 14h2v1h-2zM28 14h4v1h-4zM38 14h3v1h-3zM42 14h1v1h-1zM44 14h2v1h-2zM47 14h2v1h-2zM52 14h1v1h-1zM5 15h2v1h-2zM8 15h2v1h-2zM13 15h2v1h-2zM17 15h2v1h-2zM20 15h2v1h-2zM27 15h2v1h-2zM32 15h1v1h-1zM34 15h1v1h-1zM36 15h2v1h-2zM39 15h1v1h-1zM46 15h4v1h-4zM52 15h1v1h-1zM4 16h5v1h-5zM10 16h3v1h-3zM14 16h2v1h-2zM19 16h1v1h-1zM21 16h2v1h-2zM25 16h1v1h-1zM27 16h3v1h-3zM33 16h1v1h-1zM35 16h1v1h-1zM39 16h2v1h-2zM44 16h3v1h-3zM50 16h1v1h-1zM4 17h4v1h-4zM9 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM16 17h9v1h-9zM26 17h4v1h-4zM33 17h2v1h-2zM36 17h2v1h-2zM43 17h1v1h-1zM46 17h2v1h-2zM49 17h1v1h-1zM51 17h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM9 18h2v1h-2zM15 18h3v1h-3zM19 18h2v1h-2zM22 18h1v1h-1zM24 18h3v1h-3zM28 18h1v1h-1zM30 18h3v1h-3zM34 18h3v1h-3zM38 18h1v1h-1zM40 18h4v1h-4zM45 18h1v1h-1zM48 18h3v1h-3zM52 18h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM14 19h2v1h-2zM17 19h1v1h-1zM21 19h4v1h-4zM26 19h2v1h-2zM29 19h3v1h-3zM33 19h6v1h-6zM43 19h4v1h-4zM48 19h1v1h-1zM52 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM23 20h3v1h-3zM28 20h3v1h-3zM32 20h1v1h-1zM37 20h2v1h-2zM40 20h1v1h-1zM43 20h2v1h-2zM47 20h1v1h-1zM49 20h1v1h-1zM52 20h1v1h-1zM4 21h2v1h-2zM7 21h3v1h-3zM13 21h2v1h-2zM16 21h1v1h-1zM20 21h1v1h-1zM25 21h1v1h-1zM27 21h3v1h-3zM31 21h2v1h-2zM34 21h1v1h-1zM37 21h1v1h-1zM46 21h2v1h-2zM49 21h1v1h-1zM51 21h2v1h-2zM4 22h3v1h-3zM9 22h5v1h-5zM15 22h2v1h-2zM18 22h5v1h-5zM27 22h3v1h-3zM32 22h2v1h-2zM35 22h1v1h-1zM38 22h1v1h-1zM41 22h3v1h-3zM45 22h1v1h-1zM47 22h1v1h-1zM49 22h1v1h-1zM51 22h2v1h-2zM4 23h1v1h-1zM6 23h3v1h-3zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h2v1h-2zM21 23h2v1h-2zM25 23h1v1h-1zM27 23h1v1h-1zM29 23h3v1h-3zM34 23h1v1h-1zM38 23h2v1h-2zM47 23h3v1h-3zM5 24h1v1h-1zM7 24h4v1h-4zM13 24h1v1h-1zM15 24h2v1h-2zM23 24h2v1h-2zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h1v1h-1zM37 24h2v1h-2zM40 24h1v1h-1zM44 24h1v1h-1zM46 24h1v1h-1zM50 24h1v1h-1zM52 24h1v1h-1zM4 25h1v1h-1zM6 25h2v1h-2zM9 25h1v1h-1zM12 25h1v1h-1zM15 25h3v1h-3zM22 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM29 25h3v1h-3zM33 25h2v1h-2zM36 25h1v1h-1zM39 25h2v1h-2zM43 25h1v1h-1zM46 25h1v1h-1zM51 25h1v1h-1zM4 26h9v1h-9zM14 26h3v1h-3zM19 26h2v1h-2zM25 26h7v1h-7zM35 26h8v1h-8zM44 26h7v1h-7zM52 26h1v1h-1zM4 27h1v1h-1zM6 27h3v1h-3zM12 27h1v1h-1zM14 27h1v1h-1zM16 27h2v1h-2zM21 27h1v1h-1zM25 27h2v1h-2zM30 27h1v1h-1zM32 27h3v1h-3zM36 27h1v1h-1zM43 27h2v1h-2zM48 27h2v1h-2zM52 27h1v1h-1zM5 28h2v1h-2zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h2v1h-2zM16 28h2v1h-2zM19 28h8v1h-8zM28 28h1v1h-1zM30 28h2v1h-2zM34 28h2v1h-2zM37 28h4v1h-4zM42 28h1v1h-1zM44 28h1v1h-1zM46 28h1v1h-1zM48 28h3v1h-3zM52 28h1v1h-1zM4 29h5v1h-5zM12 29h2v1h-2zM15 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM25 29h2v1h-2zM30 29h2v1h-2zM34 29h1v1h-1zM36 29h2v1h-2zM43 29h2v1h-2zM48 29h2v1h-2zM51 29h1v1h-1zM4 30h2v1h-2zM8 30h6v1h-6zM15 30h1v1h-1zM17 30h2v1h-2zM20 30h1v1h-1zM22 30h1v1h-1zM24 30h1v1h-1zM26 30h5v1h-5zM33 30h1v1h-1zM37 30h2v1h-2zM40 30h3v1h-3zM44 30h5v1h-5zM50 30h1v1h-1zM52 30h1v1h-1zM4 31h5v1h-5zM11 31h1v1h-1zM13 31h1v1h-1zM15 31h2v1h-2zM20 31h4v1h-4zM25 31h2v1h-2zM28 31h1v1h-1zM31 31h2v1h-2zM36 31h1v1h-1zM45 31h1v1h-1zM49 31h1v1h-1zM4 32h1v1h-1zM6 32h1v1h-1zM10 32h2v1h-2zM13 32h4v1h-4zM19 32h1v1h-1zM23 32h1v1h-1zM25 32h2v1h-2zM28 32h1v1h-1zM33 32h2v1h-2zM38 32h3v1h-3zM42 32h2v1h-2zM45 32h2v1h-2zM50 32h3v1h-3zM4 33h2v1h-2zM7 33h1v1h-1zM9 33h1v1h-1zM11 33h1v1h-1zM13 33h3v1h-3zM18 33h1v1h-1zM20 33h2v1h-2zM25 33h1v1h-1zM27 33h1v1h-1zM31 33h1v1h-1zM33 33h2v1h-2zM36 33h1v1h-1zM40 33h2v1h-2zM43 33h1v1h-1zM47 33h1v1h-1zM49 33h1v1h-1zM51 33h1v1h-1zM4 34h2v1h-2zM8 34h9v1h-9zM19 34h1v1h-1zM21 34h3v1h-3zM25 34h2v1h-2zM31 34h1v1h-1zM33 34h3v1h-3zM39 34h2v1h-2zM43 34h2v1h-2zM46 34h2v1h-2zM52 34h1v1h-1zM6 35h1v1h-1zM8 35h2v1h-2zM11 35h1v1h-1zM13 35h4v1h-4zM19 35h1v1h-1zM21 35h1v1h-1zM25 35h1v1h-1zM27 35h1v1h-1zM29 35h3v1h-3zM33 35h4v1h-4zM41 35h1v1h-1zM45 35h1v1h-1zM48 35h1v1h-1zM51 35h1v1h-1zM6 36h1v1h-1zM8 36h1v1h-1zM10 36h1v1h-1zM12 36h2v1h-2zM16 36h1v1h-1zM18 36h2v1h-2zM21 36h5v1h-5zM28 36h2v1h-2zM31 36h1v1h-1zM33 36h1v1h-1zM37 36h2v1h-2zM40 36h2v1h-2zM43 36h2v1h-2zM46 36h3v1h-3zM7 37h3v1h-3zM13 37h1v1h-1zM16 37h1v1h-1zM21 37h1v1h-1zM25 37h4v1h-4zM31 37h1v1h-1zM34 37h1v1h-1zM37 37h1v1h-1zM39 37h1v1h-1zM43 37h2v1h-2zM49 37h1v1h-1zM52 37h1v1h-1zM5 38h1v1h-1zM7 38h4v1h-4zM12 38h2v1h-2zM15 38h1v1h-1zM19 38h1v1h-1zM22 38h1v1h-1zM24 38h2v1h-2zM28 38h1v1h-1zM31 38h1v1h-1zM33 38h1v1h-1zM38 38h1v1h-1zM40 38h5v1h-5zM46 38h4v1h-4zM51 38h2v1h-2zM4 39h3v1h-3zM9 39h1v1h-1zM11 39h1v1h-1zM13 39h1v1h-1zM16 39h1v1h-1zM22 39h2v1h-2zM25 39h8v1h-8zM34 39h1v1h-1zM39 39h1v1h-1zM45 39h1v1h-1zM49 39h1v1h-1zM4 40h1v1h-1zM6 40h2v1h-2zM10 40h2v1h-2zM13 40h1v1h-1zM18 40h2v1h-2zM23 40h5v1h-5zM31 40h1v1h-1zM35 40h1v1h-1zM38 40h1v1h-1zM40 40h1v1h-1zM43 40h6v1h-6zM50 40h3v1h-3zM5 41h1v1h-1zM12 41h1v1h-1zM14 41h1v1h-1zM17 41h3v1h-3zM22 41h1v1h-1zM25 41h1v1h-1zM28 41h3v1h-3zM32 41h1v1h-1zM34 41h2v1h-2zM43 41h4v1h-4zM50 41h2v1h-2zM5 42h1v1h-1zM9 42h2v1h-2zM17 42h1v1h-1zM20 42h2v1h-2zM27 42h1v1h-1zM29 42h1v1h-1zM31 42h1v1h-1zM36 42h3v1h-3zM40 42h3v1h-3zM44 42h1v1h-1zM46 42h2v1h-2zM52 42h1v1h-1zM5 43h3v1h-3zM11 43h3v1h-3zM15 43h1v1h-1zM19 43h1v1h-1zM22 43h1v1h-1zM25 43h2v1h-2zM28 43h2v1h-2zM32 43h1v1h-1zM34 43h3v1h-3zM38 43h1v1h-1zM42 43h1v1h-1zM48 43h2v1h-2zM52 43h1v1h-1zM4 44h3v1h-3zM10 44h1v1h-1zM13 44h1v1h-1zM16 44h2v1h-2zM19 44h1v1h-1zM21 44h1v1h-1zM24 44h1v1h-1zM26 44h6v1h-6zM33 44h2v1h-2zM39 44h2v1h-2zM43 44h6v1h-6zM50 44h1v1h-1zM52 44h1v1h-1zM12 45h2v1h-2zM16 45h1v1h-1zM18 45h1v1h-1zM23 45h1v1h-1zM25 45h2v1h-2zM30 45h1v1h-1zM34 45h1v1h-1zM36 45h1v1h-1zM39 45h2v1h-2zM43 45h2v1h-2zM48 45h2v1h-2zM4 46h7v1h-7zM13 46h1v1h-1zM15 46h3v1h-3zM20 46h1v1h-1zM22 46h2v1h-2zM25 46h2v1h-2zM28 46h1v1h-1zM30 46h1v1h-1zM33 46h1v1h-1zM35 46h1v1h-1zM37 46h3v1h-3zM42 46h1v1h-1zM44 46h1v1h-1zM46 46h1v1h-1zM48 46h2v1h-2zM51 46h2v1h-2zM4 47h1v1h-1zM10 47h1v1h-1zM12 47h2v1h-2zM15 47h1v1h-1zM18 47h3v1h-3zM22 47h2v1h-2zM25 47h2v1h-2zM30 47h1v1h-1zM32 47h5v1h-5zM39 47h1v1h-1zM44 47h1v1h-1zM48 47h2v1h-2zM4 48h1v1h-1zM6 48h3v1h-3zM10 48h1v1h-1zM12 48h5v1h-5zM18 48h3v1h-3zM22 48h1v1h-1zM25 48h6v1h-6zM33 48h3v1h-3zM37 48h2v1h-2zM40 48h1v1h-1zM42 48h7v1h-7zM50 48h3v1h-3zM4 49h1v1h-1zM6 49h3v1h-3zM10 49h1v1h-1zM12 49h1v1h-1zM14 49h4v1h-4zM19 49h1v1h-1zM23 49h2v1h-2zM26 49h2v1h-2zM31 49h6v1h-6zM39 49h3v1h-3zM44 49h6v1h-6zM52 49h1v1h-1zM4 50h1v1h-1zM6 50h3v1h-3zM10 50h1v1h-1zM12 50h1v1h-1zM14 50h1v1h-1zM16 50h2v1h-2zM19 50h1v1h-1zM21 50h1v1h-1zM24 50h3v1h-3zM28 50h2v1h-2zM32 50h6v1h-6zM40 50h2v1h-2zM43 50h1v1h-1zM50 50h1v1h-1zM4 51h1v1h-1zM10 51h1v1h-1zM14 51h1v1h-1zM18 51h7v1h-7zM27 51h2v1h-2zM31 51h1v1h-1zM33 51h5v1h-5zM39 51h1v1h-1zM43 51h2v1h-2zM46 51h1v1h-1zM48 51h1v1h-1zM52 51h1v1h-1zM4 52h7v1h-7zM12 52h1v1h-1zM15 52h2v1h-2zM18 52h1v1h-1zM20 52h1v1h-1zM22 52h4v1h-4zM28 52h2v1h-2zM31 52h1v1h-1zM33 52h1v1h-1zM38 52h1v1h-1zM40 52h1v1h-1zM43 52h1v1h-1zM45 52h1v1h-1zM49 52h1v1h-1zM51 52h2v1h-2z"/></svg><div><p>Aponte a câmera do aplicativo do seu banco para o QR code ou copie a chave Pix:</p><code id="chave">a45f6f86-95f5-4fb8-be16-f2b6d15421d3</code><button class="agir" id="copiaPix">Copiar chave Pix</button><p id="avisoPix" role="status"></p></div></div></div>
+</div></section>
+<section id="extra"><div class="dentro">
+ <div><h2>A história em colagens</h2><p>Trechos de cada capítulo em fotos recortadas que se mexem enquanto você rola a página. Tem carro para ligar, sinal para abrir e velas para soprar.</p><button class="agir" id="verColagens2">Ver as colagens</button></div>
+ <img src="img/kombi.webp" alt="" loading="lazy">
+</div></section>
+<section id="fita"><div class="dentro">
+ <h2>A fita do Johnny</h2>
+ <div class="duas"><div><div class="k7"><img src="img/fita.webp" alt="Fita cassete preta com etiqueta vermelha" loading="lazy"><span>Para o João, não para o Johnny</span></div>
+ <a id="spot" href="https://open.spotify.com/playlist/57uk92sFwgi0chbmnVCVZa" target="_blank" rel="noopener"><img src="img/capa.webp" alt="" width="480" height="480" loading="lazy"><span><b>Dezesseis</b><small>Playlist de Vinícius Costardi</small><em>Ouvir no Spotify</em></span></a></div>
+ <div><ul id="faixas"></ul></div></div>
+</div></section>
+<section id="fim"><div class="dentro">
+ <h2>Dezesseis</h2>
+ <p>Uma história por Vinícius Costardi, inspirada em “Dezesseis”, canção de Renato Russo gravada pela Legião Urbana.</p>
+ <p><button class="agir" id="denovo">Começar de novo</button></p>
+ <details><summary>Créditos das fotos</summary><p>As fotos foram publicadas por seus autores no Flickr sob a licença <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Foram recortadas, recoloridas e retocadas para as colagens.</p><ul id="fotos">
+<li><a href="https://www.flickr.com/photos/cayobo/7227497116">Sunset Wedding Kiss - Key West Florida</a>, por Cayobo</li>
+<li><a href="https://www.flickr.com/photos/geishaboy500/3077573225">Fender Acoustic Guitar</a>, por THOR</li>
+<li><a href="https://www.flickr.com/photos/ciokka/8737027476">Strawberry yogurt cake!</a>, por Ciokka</li>
+<li><a href="https://www.flickr.com/photos/teedle/6519262723">Warm sweater + big buttons</a>, por Tasha</li>
+<li><a href="https://www.flickr.com/photos/juliejordanscott/4883459958">hands in the buttons</a>, por Julie Jordan Scott</li>
+<li><a href="https://www.flickr.com/photos/tusnelda/8208561488">Recycling buttons from the jar</a>, por storebukkebruse</li>
+<li><a href="https://www.flickr.com/photos/saverello/8236985986">Polymer Clay Rainbow Buttons</a>, por Susan Averello</li>
+<li><a href="https://www.flickr.com/photos/bohman/3216438752">moleskine-1</a>, por Linus Bohman</li>
+<li><a href="https://www.flickr.com/photos/bkm_br/7329001910">Chevrolet Opala</a>, por Bruno Kussler Marques</li>
+<li><a href="https://www.flickr.com/photos/49889874@N05/4969063262">HARD HAT</a>, por marc falardeau</li>
+<li><a href="https://www.flickr.com/photos/sarahvain/16627171290">It all started with a hot dog stand. Check out my feature about Kenwood&#x27;s @paloozagastropub in the next issue of the #sonomavalley Sun!</a>, por Sarah Stierch</li>
+<li><a href="https://www.flickr.com/photos/oscaralexander/1453329637">Seahorse</a>, por Alex Griffioen</li>
+<li><a href="https://www.flickr.com/photos/jimmytst/9114544102">Altocumulus clouds in the sky</a>, por Jimmy Tan</li>
+<li><a href="https://www.flickr.com/photos/wonderlane/5180602734">Tail lights, lights, rain on my windshield, cool, wet, groovy, Seattle, Washington, USA</a>, por Wonderlane</li>
+<li><a href="https://www.flickr.com/photos/63920826@N02/7135020661">Snow handprints</a>, por five seventh</li>
+<li><a href="https://www.flickr.com/photos/blondinrikard/16473360661">Capitol movie theatre</a>, por Blondinrikard Fröberg</li>
+<li><a href="https://www.flickr.com/photos/agenciasenado/15702767651/">Movimento Novembro Azul: Iluminação do Congresso Nacional</a>, por Senado Federal</li>
+<li><a href="https://www.flickr.com/photos/phoebe_photo/15809788031">Cover, India, 1961</a>, por Phoebe Baker</li>
+<li><a href="https://www.flickr.com/photos/randa/7134041581">Long Road Home</a>, por Rick Cooper</li>
+<li><a href="https://www.flickr.com/photos/zeevveez/10114689695">Father and Daughter Crosswalking - Silhouette</a>, por zeevveez</li>
+<li><a href="https://www.flickr.com/photos/midgetbro09/5914947464">iPhone Cassette</a>, por dallashangerphoto</li>
+<li><a href="https://www.flickr.com/photos/mk-creatures/12746441314">How to make a lamp post beautiful!</a>, por Michael MK Khor</li>
+<li><a href="https://www.flickr.com/photos/jamiecat/3780023811">Vintage Matchbooks &amp; Matchboxes</a>, por Jamiecat *</li>
+<li><a href="https://www.flickr.com/photos/shannonpatrick17/13436411993">Skid Marks</a>, por shannonpatrick17</li>
+<li><a href="https://www.flickr.com/photos/horiavarlan/4326852259">Tall grass in mountain meadow</a>, por Horia Varlan</li>
+<li><a href="https://www.flickr.com/photos/mauroguanandi/9578065750">Golden-trumpette tree- brasilian walnut - ype amarelo, lapacho amarillo , tabebuia sp.</a>, por mauroguanandi</li>
+<li><a href="https://www.flickr.com/photos/85546319@N04/18085715784">Vintage Leather Jacket</a>, por Robert  Sheie</li>
+<li><a href="https://www.flickr.com/photos/motosclasicas/9531167180">2013 Volkswagen Kombi Last Edition</a>, por German Medeot</li>
+<li><a href="https://www.flickr.com/photos/jaliyaj/4679866384">Incandescent Light Bulb in Rural Community Center</a>, por jaliyaj</li>
+<li><a href="https://www.flickr.com/photos/chazoid/8542717631">Untitled</a>, por c_ambler</li>
+<li><a href="https://www.flickr.com/photos/free-stock/6827887132">Orange-Close-Up_Single-Fruit__33217</a>, por Emilian Robert Vicol</li>
+<li><a href="https://www.flickr.com/photos/cambodia4kidsorg/2384504119">White Lily in the White Garden</a>, por Cambodia4kids.org Beth Kanter</li>
+<li><a href="https://www.flickr.com/photos/juggernautco/9325937553/">I Like Blackboards</a>, por Daniel X. O&amp;#x27;Neil</li>
+<li><a href="https://www.flickr.com/photos/drewcoffman/4603358068">Blue Suitcase</a>, por Drew Coffman</li>
+<li><a href="https://www.flickr.com/photos/joyosity/3474057847">Mangoes!</a>, por Joy</li>
+<li><a href="https://www.flickr.com/photos/daveseven/3465715623">Ford Maverick Grabber</a>, por dave_7</li>
+<li><a href="https://www.flickr.com/photos/carolyncoles/502306155">Gold frame</a>, por Carolyn Coles</li>
+<li><a href="https://www.flickr.com/photos/magro-family/4689110419">Strawberry Plant</a>, por Julie Magro</li>
+<li><a href="https://www.flickr.com/photos/robscomputer/8955463188">V8 engine</a>, por Robert Freiberger</li>
+<li><a href="https://www.flickr.com/photos/tourist_on_earth/3545751750">wet night road</a>, por tourist_on_earth</li>
+<li><a href="https://www.flickr.com/photos/oatsy40/7094086679">A Large Cumulus Cloud</a>, por oatsy40</li>
+<li><a href="https://www.flickr.com/photos/alishav/4253620642">My Glasses (1)</a>, por Alisha Vargas</li>
+<li><a href="https://www.flickr.com/photos/serenadedabyss/20982902264">New glasses hype! They are so lightweight and comfortable~ :3</a>, por serenadedabyss</li>
+<li><a href="https://www.flickr.com/photos/haleynealphotography/2198304495">My eye.</a>, por Haleyface</li>
+<li><a href="https://www.flickr.com/photos/86223174@N03/9944663253">CMA Flecha Azul, restaurado</a>, por Galeria de Fan Bus, difusión y prensa</li>
+<li><a href="https://www.flickr.com/photos/bkm_br/7329011750">Chevrolet Opala</a>, por Bruno Kussler Marques</li>
+<li><a href="https://www.flickr.com/photos/29233640@N07/6787843324">flight</a>, por Robert Couse-Baker</li>
+<li><a href="https://www.flickr.com/photos/23972840@N04/2566034331">The pool at night</a>, por Brian Shamblen</li>
+<li><a href="https://www.flickr.com/photos/rsvstks/19428230">Storm Clouds ( series 1) - 3</a>, por rsvstks</li>
+<li><a href="https://www.flickr.com/photos/heydanielle/5341570547">Piggy Bank</a>, por Danielle Elder</li>
+<li><a href="https://www.flickr.com/photos/ell-r-brown/7949222296">Brooklands Road, Hall Green - new lamppost installation - old lamp</a>, por Elliott Brown</li>
+<li><a href="https://www.flickr.com/photos/derekmswanson/4503141661">vintage radio</a>, por Derek Swanson</li>
+<li><a href="https://www.flickr.com/photos/darakero/10080043863">DP2 Merrill test</a>, por DaraKero_F</li>
+<li><a href="https://www.flickr.com/photos/prefeituradeolinda/14617546360">Modernização dos semáforos - Av. Governador Carlos de Lima Cavalcante</a>, por Prefeitura de Olinda</li>
+<li><a href="https://www.flickr.com/photos/mpotify/13409279614">1977 Siemens Telephone, Germany</a>, por mpotify</li>
+<li><a href="https://www.flickr.com/photos/69125796@N00/7420792460">The Long Road to Eternity</a>, por starmanseries</li>
+<li><a href="https://www.flickr.com/photos/bkm_br/7436414012">Chevrolet Opala Comodoro</a>, por Bruno Kussler Marques</li>
+<li><a href="https://www.flickr.com/photos/gish700/132615193">clothesline.JPG</a>, por Sharonimous Maximous</li>
+<li><a href="https://www.flickr.com/photos/aramc/5460244258">Speedometer</a>, por aramc</li>
+<li><a href="https://www.flickr.com/photos/21025851@N00/2168427397">Acoustic guitar</a>, por eurok</li>
+<li><a href="https://www.flickr.com/photos/12567713@N00/60749895">African Violet</a>, por born1945</li>
+<li><a href="https://www.flickr.com/photos/28359281@N07/5077507509">Micro DD-35 turntable</a>, por Joe Allen</li>
+<li><a href="https://www.flickr.com/photos/markmorgantrinidad/14692644551">Prefect Steering Wheel and dash (1)</a>, por Mark Morgan</li>
+</ul></details>
+</div></section>
+<nav id="estrada" aria-label="Navegação"><button id="voltar">Voltar ao livro</button><button id="abreLista">Capítulos</button><div id="pista" aria-hidden="true"><img src="img/opala.webp" alt=""></div><button id="letra">Letra maior</button><button id="som" aria-pressed="false">Som: não</button></nav>
+<dialog id="indice" aria-label="Capítulos"><div class="topo"><b>Capítulos</b><button data-fecha>Fechar</button></div><div id="lista"></div></dialog>
+<noscript>Este livro precisa de JavaScript para abrir.</noscript>
+<script src="livro.js"></script>
+<script src="cenas.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
