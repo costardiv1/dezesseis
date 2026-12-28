@@ -187,3 +187,5 @@ body:has(#nl-badge-frame) #estrada{align-content:start;grid-template-rows:46px}
 /* segunda tira da capa */
 #capa .rosto .inspira{display:table;margin-top:.5em;font-size:clamp(14px,1.45vw,19px);background:#f7f2e6;color:#17151a;transform:rotate(.8deg)}
 @media(max-aspect-ratio:9/10){#capa .rosto .inspira{font-size:clamp(14px,3.6vw,27px)}}
+
+#baixar{margin:34px 0 38px;padding-top:26px;border-top:2px solid var(--tinta);max-width:62ch}#baixar h3{font:400 clamp(26px,3vw,36px)/1.1 "Abril Fatface",serif;margin:0 0 .6em}#baixar .bt{display:flex;flex-wrap:wrap;gap:18px 22px;margin:0 0 20px}#baixar a.agir{display:inline-flex;align-items:center;text-decoration:none}#baixar .nota{font-size:16px;margin:0}
