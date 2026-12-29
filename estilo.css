@@ -87,13 +87,13 @@ dialog::backdrop{background:#000}
 .corpo::after{content:"";display:block;clear:both}
 .corpo p{margin:0 0 .85em;text-wrap:pretty}.corpo hr{border:0;height:2.4em;margin:0;clear:none}
 .corpo>.ler{margin-top:34px;font-size:16px}
-.fig{margin:1.5em auto 1.8em;transform:rotate(var(--g));transition:transform .7s cubic-bezier(.2,.9,.3,1.15)}
+.fig{margin:1.5em auto 1.8em;transform:rotate(var(--g));transition:transform 1s cubic-bezier(.2,.9,.3,1.15)}
 .fig.espera:not(.visto){transform:translateX(26px) rotate(calc(var(--g) + 9deg))}.fig.esq.espera:not(.visto){transform:translateX(-26px) rotate(calc(var(--g) - 9deg))}
 .fig.larga{width:min(84%,360px)}.fig.media{width:min(66%,270px)}.fig.alta{width:min(34%,130px)}
 .fig.fio{width:120px}.fig.fio img{height:270px;object-fit:cover;object-position:50% 100%}
 .adeus{height:86vh;height:86svh;background:#08070b;display:grid;place-items:center;overflow:hidden}
 .adeus img{width:min(62vw,430px);transition:transform 4.5s cubic-bezier(.3,0,.7,.4),opacity 4.5s ease-in}
-.adeus.visto img{transform:translateY(-16vh) scale(.1);opacity:0}
+.adeus:not(.visto) img{transition:none}.adeus.visto img{transition-delay:.5s;transform:translateY(-16vh) scale(.1);opacity:0}
 #extra{background:#f4793f;padding:clamp(48px,7vw,96px) max(5vw,18px);overflow:hidden}
 #extra .dentro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(20px,5vw,70px);align-items:center}
 #extra h2{font:400 clamp(34px,5vw,64px)/1.05 "Abril Fatface",serif;margin:0 0 .4em;text-wrap:balance}#extra p{max-width:34em;margin:0 0 1.4em}#extra img{transform:rotate(-3deg)}
@@ -105,7 +105,7 @@ body:not(.modo-colagens) .cena:not(#capa),body:not(.modo-colagens) #som,body:not
 @media(max-width:640px){#extra .dentro{grid-template-columns:minmax(0,1fr)}#extra img{max-width:300px;margin:0 auto}.modo-colagens #abreLista{display:none}}
 .fig svg{filter:drop-shadow(3px 5px 0 rgba(10,6,12,.24))}.fig.media.planta{width:min(98%,400px)}
 @media(min-width:700px){.fig.media.planta{width:330px}}
-@media(prefers-reduced-motion:reduce){.fig,.fig.espera:not(.visto){transition:none;transform:rotate(var(--g))}.adeus img{transition:none}.adeus.visto img{transform:scale(.5);opacity:.8}}
+@media(prefers-reduced-motion:reduce){.fig,.fig.espera:not(.visto){transition:none;transform:rotate(var(--g))}.adeus img{transition:none}.adeus.visto img{transition:none;transform:scale(.5);opacity:.8}}
 
 /* playlist e créditos */
 #doar{background:var(--azul);color:#fff8e4;padding:clamp(48px,7vw,96px) max(5vw,18px)}

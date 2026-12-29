@@ -81,7 +81,9 @@ let nFig=0;
  if(i===17){const z=document.createElement('div');z.className='adeus';z.setAttribute('aria-hidden','true');z.innerHTML='<img src="img/traseira.webp" alt="" loading="lazy">';a.append(z)}
  historia.append(a);capitulos.push(a)});
 if(!window.LIVRO)historia.innerHTML='<p class="corpo">O texto não carregou. Recarregue a página para tentar de novo.</p>';
-if('IntersectionObserver'in window){const olha=new IntersectionObserver(q=>q.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');olha.unobserve(e.target)}}),{threshold:.35});$$('.fig,.adeus',historia).forEach(f=>{f.classList.add('espera');olha.observe(f)})}
+/* as fotos só se mexem quando chegam na altura dos olhos, e o Opala só vai embora com ele no meio da tela (e volta se a pessoa voltar) */
+if('IntersectionObserver'in window){const olha=new IntersectionObserver(q=>q.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');olha.unobserve(e.target)}}),{rootMargin:'0px 0px -28% 0px',threshold:.5});$$('.fig',historia).forEach(f=>{f.classList.add('espera');olha.observe(f)});
+ const parte=new IntersectionObserver(q=>q.forEach(e=>{if(e.intersectionRatio>=.5)e.target.classList.add('visto')}),{rootMargin:'0px 0px -44% 0px',threshold:.5}),some=new IntersectionObserver(q=>q.forEach(e=>{if(!e.isIntersecting)e.target.classList.remove('visto')}));$$('.adeus',historia).forEach(f=>{parte.observe(f);some.observe(f)})}
 
 /* ---------- animação ligada à rolagem ---------- */
 const suave=x=>x*x*(3-2*x);
