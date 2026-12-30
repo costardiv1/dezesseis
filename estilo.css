@@ -189,3 +189,14 @@ body:has(#nl-badge-frame) #estrada{align-content:start;grid-template-rows:46px}
 @media(max-aspect-ratio:9/10){#capa .rosto .inspira{font-size:clamp(14px,3.6vw,27px)}}
 
 #baixar{margin:34px 0 38px;padding-top:26px;border-top:2px solid var(--tinta);max-width:62ch}#baixar h3{font:400 clamp(26px,3vw,36px)/1.1 "Abril Fatface",serif;margin:0 0 .6em}#baixar .bt{display:flex;flex-wrap:wrap;gap:18px 22px;margin:0 0 20px}#baixar a.agir{display:inline-flex;align-items:center;text-decoration:none}#baixar .nota{font-size:16px;margin:0}
+
+#mandar{position:fixed;z-index:55;right:0;bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px) + 14px);display:grid;justify-items:end;gap:12px;pointer-events:none}#mandar>*{pointer-events:auto}
+#aba{overflow:hidden;padding:6px 14px 10px 6px;pointer-events:none!important}
+#compartilha{pointer-events:auto;display:flex;align-items:center;gap:.55em;border:0;height:50px;min-width:50px;padding:0 13px;background:var(--verm);color:#fff;font:400 17px/1 "Alfa Slab One",Rockwell,serif;box-shadow:3px 5px 0 rgba(10,6,12,.45);transform:rotate(-3deg);transition:transform .3s cubic-bezier(.2,.9,.3,1.1)}#compartilha svg{width:24px;height:24px;flex:none}#compartilha span{display:none}
+.no-fim #compartilha span{display:inline}
+#opcoes{margin-right:14px;width:min(270px,calc(100vw - 28px));background:var(--papel);color:var(--tinta);padding:12px;box-shadow:5px 7px 0 rgba(10,6,12,.45);display:grid;gap:8px}#opcoes[hidden]{display:none}
+#opcoes a,#opcoes button{display:flex;align-items:center;min-height:46px;padding:0 14px;border:0;background:var(--tinta);color:var(--papel);font:600 16px/1.2 Literata,Georgia,serif;text-decoration:none;text-align:left}#opcoes a{background:#1c7a4a;color:#fff}#opcoes p{margin:0;font-size:15px;line-height:1.35}#opcoes p:empty{display:none}
+@media(max-width:999px){.encolhe #compartilha:not(:focus-visible):not([aria-expanded=true]){transform:translateX(36px) rotate(-3deg)}.encolhe #compartilha:not([aria-expanded=true]){padding-left:6px}.encolhe #compartilha:not([aria-expanded=true]) svg{width:19px;height:19px}}
+#mandar.na-capa{bottom:42%}#fim{padding-bottom:calc(var(--bar) + 120px)}
+@media(min-width:1000px){#aba{padding-right:22px}#compartilha span{display:inline}.modo-colagens #compartilha span,.na-capa #compartilha span{display:none}}
+@media(prefers-reduced-motion:reduce){#compartilha{transition:none}}

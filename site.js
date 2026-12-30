@@ -211,6 +211,17 @@ const url=id=>'https://open.spotify.com/track/'+id;
 FAIXAS.forEach(([lado,fs])=>{const li=document.createElement('li');li.innerHTML=`<h3>${lado}</h3>`+fs.map(([n,a,id])=>`<a href="${url(id)}" target="_blank" rel="noopener"><span>${n}</span><small>${a}</small></a>`).join('');$('#faixas').append(li)});
 /* tocador do Spotify: só fora do claude.ai, que não deixa páginas de outros sites aparecerem dentro da dele */
 if(!/claude/.test(location.hostname)){const s=$('#spot'),f=document.createElement('iframe');f.src=s.href.replace('.com/','.com/embed/');f.title='Playlist Dezesseis no Spotify';f.height=420;f.loading='lazy';f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';s.after(f);document.addEventListener('securitypolicyviolation',()=>f.remove(),{once:true})}
+/* compartilhar: no celular abre a lista de aplicativos do aparelho; no computador, um menu pequeno. Durante a leitura o botão fica encolhido na margem, para não cobrir o texto */
+{const LINK='https://dezesseis.xyz/',FALA='Dezesseis, uma história por Vinícius Costardi, inspirada na canção da Legião Urbana.',bt=$('#compartilha'),op=$('#opcoes'),caixa=$('#mandar'),toque=matchMedia('(pointer:coarse)');
+$('#mandaZap').href='https://wa.me/?text='+encodeURIComponent(FALA+' '+LINK);
+const menu=v=>{op.hidden=!v;bt.setAttribute('aria-expanded',v);$('#avisoLink').textContent=''};
+bt.onclick=async()=>{if(!op.hidden)return menu(false);if(navigator.share&&toque.matches){try{await navigator.share({title:'Dezesseis',text:FALA,url:LINK});return}catch(e){if(e.name==='AbortError')return}}menu(true)};
+$('#copiaLink').onclick=async()=>{const a=$('#avisoLink');try{await navigator.clipboard.writeText(LINK);a.textContent='Link copiado. Agora é só colar.'}catch(e){a.textContent=LINK;getSelection().selectAllChildren(a)}};
+$('#mandaZap').onclick=()=>setTimeout(menu,300,false);
+document.addEventListener('click',e=>{if(!op.hidden&&!caixa.contains(e.target))menu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!op.hidden){menu(false);bt.focus()}});
+let ant=scrollY,soma=0;const aba=()=>{const d=scrollY-ant;ant=scrollY;soma=d*soma>0?soma+d:d;const capa=!colagens&&scrollY<innerHeight*.5,fim=!colagens&&$('#doar').getBoundingClientRect().top<innerHeight*.8;
+ caixa.classList.toggle('na-capa',capa);caixa.classList.toggle('no-fim',fim);if(fim)caixa.classList.remove('encolhe');else if(colagens||capa||soma>24)caixa.classList.add('encolhe');else if(soma<-60)caixa.classList.remove('encolhe')};
+addEventListener('scroll',aba,{passive:true});addEventListener('resize',aba);aba()}
 $('#denovo').onclick=()=>scrollTo({top:0,behavior:'auto'});
 
 mede();larg=innerWidth;const h=location.hash.slice(1);if(h){atual='';rota()}y=scrollY;acorda();
